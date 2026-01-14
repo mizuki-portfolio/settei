@@ -1,0 +1,76 @@
+@charset "utf-8";
+
+body.dark {
+  background: #111;
+  color: #fff;
+}
+
+body.light {
+  background: #fff;
+  color: #000;
+}
+
+body.small {
+  font-size: 16px;
+}
+
+body.medium {
+  font-size: 18px;
+}
+
+body.large {
+  font-size: 20px;
+}
+
+body.narrow {
+  line-height: 1.4;
+}
+
+body.normal {
+  line-height: 1.6;
+}
+
+body.wide {
+  line-height: 2;
+}
+
+h1 {
+  font-size: 36px;
+  margin: 8px 16px;
+}
+
+h2 {
+  margin: 0;
+  padding: 0;
+}
+
+.settings-card {
+  border: 1px solid #aaa;
+  border-radius: 8px;
+  margin: 16px auto;
+  padding: 16px 8px;
+  max-width: 600px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.settings-card h2 {
+  flex: 1;
+}
+
+.settings-card select {
+  padding: 8px;
+  border-radius: 8px;
+}
+
+button {
+  all: unset;
+  border: 1px solid #aaa;
+  padding: 8px;
+  border-radius: 8px;
+  display: block;
+  font-size: 16px;
+  margin: 0 0 0 auto;
+}

@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>設定</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <header>
+    <h1>
+      設定
+    </h1>
+  </header>
+
+  <main class="settings">
+    <section class="settings-card">
+      <h2>テーマ</h2>
+      <label>
+        <input type="radio" name="theme" value="light" checked>
+        ライト
+      </label>
+      <label>
+        <input type="radio" name="theme" value="dark">
+        ダーク
+      </label>
+    </section>
+
+    <section class="settings-card">
+      <h2>文字サイズ</h2>
+      <label>
+        <select class="font-select">
+          <option value="small">小</option>
+          <option value="medium">中</option>
+          <option value="large">大</option>
+      </label>
+      </select>
+    </section>
+
+    <section class="settings-card">
+      <h2>行間</h2>
+      <label>
+        <select class="line-height-select">
+          <option value="narrow">狭い</option>
+          <option value="normal">標準</option>
+          <option value="wide">広い</option>
+      </label>
+      </select>
+    </section>
+    <section class="settings-card">
+      <button class="reset">リセット</button>
+    </section>
+
+  </main>
+
+  <script src="main.js"></script>
+</body>
+
+</html>
