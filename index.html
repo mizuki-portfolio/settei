@@ -10,10 +10,12 @@
 
 <body>
   <header>
-    <h1>
+    <h1 data-i18n="settings-title">
       設定
     </h1>
   </header>
+
+  <div class="notification-toast"></div>
 
   <main class="settings">
     <section class="settings-card">
@@ -49,8 +51,131 @@
       </label>
       </select>
     </section>
+
     <section class="settings-card">
-      <button class="reset">リセット</button>
+      <h2 data-i18n="font-family">フォント</h2>
+      <label>
+        <select class="font-family-select">
+          <option value="sans-serif">ゴシック体</option>
+          <option value="serif">明朝体</option>
+          <option value="monospace">等幅</option>
+          <option value="cursive">筆記体</option>
+        </select>
+      </label>
+    </section>
+
+    <section class="settings-card">
+      <h2 data-i18n="accent-color">アクセントカラー</h2>
+      <div style="display: flex; align-items: center; gap: 8px;">
+        <input type="color" class="accent-color-picker" value="#2196F3">
+        <span class="accent-color-preview" style="padding: 4px 12px; border-radius: 4px; background: #2196F3; color: white; font-size: 12px;" data-i18n="accent-preview">プレビュー</span>
+      </div>
+    </section>
+
+    <section class="settings-card">
+      <h2 data-i18n="compact-mode">コンパクトモード</h2>
+      <label>
+        <input type="checkbox" class="compact-mode-toggle">
+        <span data-i18n="enable-compact">コンパクト表示にする</span>
+      </label>
+    </section>
+
+    <section class="settings-card">
+      <h2 data-i18n="tooltips">ツールチップ</h2>
+      <div style="display: flex; flex-direction: column; gap: 8px; align-items: flex-end;">
+        <label>
+          <input type="checkbox" class="tooltips-toggle" checked>
+          <span data-i18n="enable-tooltips">ツールチップを表示する</span>
+        </label>
+        <button class="demo-tooltip-btn" style="font-size: 12px; padding: 4px 8px;" data-tooltip="これはツールチップのデモです">
+          <span data-i18n="test-tooltip">ツールチップをテスト</span>
+        </button>
+      </div>
+    </section>
+
+    <section class="settings-card">
+      <h2 data-i18n="keyboard-shortcuts">キーボードショートカット</h2>
+      <div style="display: flex; flex-direction: column; gap: 8px; align-items: flex-end;">
+        <label>
+          <input type="checkbox" class="shortcuts-toggle" checked>
+          <span data-i18n="enable-shortcuts">ショートカットを有効にする</span>
+        </label>
+        <div style="font-size: 11px; color: #666; text-align: right;">
+          <div data-i18n="shortcut-hint">Ctrl+R: リセット</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="settings-card">
+      <h2 data-i18n="notification">通知</h2>
+      <div style="display: flex; flex-direction: column; gap: 8px; align-items: flex-end;">
+        <label>
+          <input type="checkbox" class="notification-toggle" checked>
+          <span data-i18n="enable-notification">通知を有効にする</span>
+        </label>
+        <button class="demo-notification-btn" style="font-size: 12px; padding: 4px 8px;">
+          <span data-i18n="test-notification">通知をテスト</span>
+        </button>
+      </div>
+    </section>
+
+    <section class="settings-card">
+      <h2 data-i18n="autosave">自動保存</h2>
+      <div style="display: flex; flex-direction: column; gap: 8px; align-items: flex-end;">
+        <label>
+          <input type="checkbox" class="autosave-toggle" checked>
+          <span data-i18n="enable-autosave">自動保存を有効にする</span>
+        </label>
+        <div class="autosave-status" style="font-size: 12px; color: #666;"></div>
+      </div>
+    </section>
+
+    <section class="settings-card">
+      <h2 data-i18n="animation">アニメーション</h2>
+      <div style="display: flex; flex-direction: column; gap: 8px; align-items: flex-end;">
+        <div>
+          <label>
+            <input type="radio" name="animation" value="enabled" checked>
+            <span data-i18n="enabled">有効</span>
+          </label>
+          <label>
+            <input type="radio" name="animation" value="disabled">
+            <span data-i18n="disabled">無効</span>
+          </label>
+        </div>
+        <div class="animation-demo">🎉</div>
+      </div>
+    </section>
+
+    <section class="settings-card">
+      <h2 data-i18n="language">言語</h2>
+      <label>
+        <select class="language-select">
+          <option value="ja">日本語</option>
+          <option value="en">English</option>
+          <option value="zh">中文</option>
+        </select>
+      </label>
+    </section>
+
+    <section class="settings-card">
+      <h2 data-i18n="volume">音声</h2>
+      <div style="display: flex; flex-direction: column; gap: 8px; align-items: flex-end; width: 100%;">
+        <label style="width: 100%; display: flex; align-items: center; gap: 8px;">
+          <input type="range" class="volume-slider" min="0" max="100" value="50">
+          <span class="volume-value">50%</span>
+        </label>
+        <div class="volume-visualizer">
+          <div class="volume-bar" style="width: 50%;"></div>
+        </div>
+        <button class="demo-sound-btn" style="font-size: 12px; padding: 4px 8px;">
+          <span data-i18n="test-sound">音をテスト</span>
+        </button>
+      </div>
+    </section>
+
+    <section class="settings-card">
+      <button class="reset" data-i18n="reset" data-tooltip="すべての設定をデフォルトに戻します">リセット</button>
     </section>
 
   </main>
